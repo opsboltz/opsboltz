@@ -80,7 +80,7 @@ Here are some of the tools, apps, and experiments I’ve built:
 
 ## 🔒 Cyber & CTF Side
 
-- 🧠 Top 7% on TryHackMe  
+- 🧠 Top 6% on TryHackMe  
 - 💣 Crushed 60+ CTF labs on THM, plus many more on other platforms  
 - 🧰 Built tools for recon, automation, and analysis  
 - 🕵️‍♂️ Practicing red/blue team skills on the regular  
