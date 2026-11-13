@@ -110,7 +110,7 @@ Here are some of the tools, apps, and experiments I’ve built:
 
 > 💬 DM me if you need to get in touch.
 
-- 📧 Email: [TCPFUCKER@mail2tor.com](mailto:TCPFUCKER@mail2tor.com)  
+- 📧 Email: [stevenburgessjr5@gmail.com](mailto:stevenburgessjr5@gmail.com)  
 - 🧠 GitHub: [github.com/opsboltz](https://github.com/opsboltz)  
 
 ---
