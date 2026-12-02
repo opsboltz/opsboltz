@@ -12,8 +12,10 @@ OS: Windows 11 (Build 23H2 - 22631)
 Resolution: 2560x1080 @ 60Hz
 CPU: Intel(R) Core(TM) i7-4770 CPU @ 3.40GHz
 GPU: NVIDIA GeForce GTX 1650
-Memory: 15.1 GB / 32.7 GB
-Disk1 Windows: 488.37 GB total 
+Memory: 32. GB
+Disk1 Windows: 488.37 GB total
+Disk2 Windows: 1TB total
+
 Disk2 Kali Linux: 2TB total
 ```
 
@@ -21,8 +23,8 @@ Disk2 Kali Linux: 2TB total
 
 ## 🧠 About Me
 
-- 🏫 16 y/o high school junior in IT & networking  
-- 🛠️ 6+ years in tech, 3+ years exploring psychology  
+- 🏫 18 y/o high school Senior in IT & networking  
+- 🛠️ 7+ years in tech, 3+ years exploring psychology  
 - 🐧 Linux lover — daily driving Kali, serving Ubuntu in the backend  
 - 📚 Currently working on:
   - CompTIA A+ Certification prep 💥  
@@ -89,7 +91,6 @@ Here are some of the tools, apps, and experiments I’ve built:
 
 ## 🔧 Currently Building
 
-- 🧠 Psychology-based AI  
 - 🧪 CustomTkinter apps that help with daily tasks  
 - 🔐 Automation & toolkits for CTF workflows  
 - 💼 Wrapping up my computer repair / Cisco A+ certification course  
@@ -101,7 +102,7 @@ Here are some of the tools, apps, and experiments I’ve built:
 - 🧠 I once had a document called **hacking_notes** from my early TryHackMe days — over 800+ lines before my system corrupted and I lost it all. That’s when I learned to back up everything.  
 - 🤖 I’ve been curious about how things work since I was 8 or 9 — I started looking into Unity just to figure out how pressing "A" made me jump.  
 - 🐍 I automate everything I can… I mean everything  
-- 🎮 I’m a gamer. I play Roblox, COD, CS2, Storror Parkour Pro, BTD6, Hitman 3, Rocket League, and more.  
+- 🎮 I’m a gamer. I play Roblox, COD, CS2, BTD6, Hitman 3, Rocket League, and more.  
 - 🗃️ Ill let you in on a small secret? I’ve always had folders like `pythonlife`, `jslife`, `bashlife`, `htmllife`, and `csslife` filled with categorized notes and projects — but those are private (of course).  
 
 ---
